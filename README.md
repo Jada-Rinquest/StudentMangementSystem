@@ -11,10 +11,12 @@ GraduateStudent
 Each student type extends the abstract Student class.
 
 Student: Responsible only for defining common student attributes and abstract behavior.
+
 UndergraduateStudent: Responsible only for undergraduate-specific logic such as:
 creditHours
 scholarshipAmount
 undergraduate tuition calculation
+
 GraduateStudent: Responsible only for graduate-specific logic such as:
 researchAssistant
 stipend
